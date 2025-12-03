@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f4f5fc;
+}
+.header {
+  display: flex;
+  flex-direction: row;
+  gap: 1000px;
+}
+.img-header {
+  width: 80px;
+  height: 30px;
+  margin-top: 30px;
+  margin-left: 150px;
+}
+.button-header {
+  background-color: #13183f;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 20px;
+  border-radius: 30px;
+  padding: 5px;
+  width: 150px;
+  height: 50px;
+  margin-top: 20px;
+  margin-right: 100px;
+}
+.section1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.div1-section1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+.h1-section1 {
+  color: #13183f;
+  font-weight: 700;
+  font-size: 65px;
+}
+.p-section1 {
+  color: #83869a;
+  font-weight: 300;
+  font-size: 20px;
+}
+.button-section1 {
+  background-color: #f02aa6;
+  border-color: #f02aa6;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 20px;
+  border-radius: 30px;
+  padding: 20px;
+  width: 150px;
+  height: 70px;
+}
+.img-section {
+  width: 800px;
+  height: 700px;
+}
+.section2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 60px;
+}
+.div1-section2 {
+  background-color: #f02aa6;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  border-radius: 10px;
+  padding-left: 20px;
+  width: 340px;
+  height: 250px;
+}
+.h2-section2 {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 30px;
+}
+.div2-section2 {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-left: 20px;
+  border-radius: 10px;
+  width: 340px;
+  height: 250px;
+}
+.icon-image {
+  width: 50px;
+  height: 50px;
+}
+.h3-section2 {
+  color: #13183f;
+  font-weight: 700;
+  font-size: 25px;
+}
+.p-section2 {
+  color: #83869a;
+  font-weight: 300;
+  font-size: 19px;
+}
+.p2-section2 {
+  color: #f74780;
+  font-weight: 600;
+  font-size: 22px;
+}
